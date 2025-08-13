@@ -1,0 +1,29 @@
+/***body { font-family: Inter, Arial, sans-serif; margin:0; padding:0; background:#f3f4f6; }
+.receipt { width: 320px; }
+@media print {
+  body { margin: 0; }
+  .receipt { width: 58mm; font-family: monospace; font-size: 12px; }
+}
+**/
+
+body { font-family: Inter, Arial, sans-serif; margin:0; padding:0; background:#f3f4f6; }
+.receipt { width: 320px; }
+@media print {
+  body { margin: 0; }
+  .receipt { width: 58mm; font-family: monospace; font-size: 12px; }
+
+  /* For smooth horizontal scrolling on category pills */
+::-webkit-scrollbar {
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #a1a1aa;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+}

@@ -1,0 +1,1 @@
+Client: run npm install, set VITE_API_URL if backend differs, then npm run dev
